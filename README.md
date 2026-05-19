@@ -9,7 +9,7 @@ Unofficial native macOS menu bar usage monitor for Codex, written in Swift.
 This project is not affiliated with OpenAI.
 
 <p align="center">
-  <img src="Assets/peek-logo.png" alt="Peek app icon" width="420">
+  <img src="Assets/peek-logo.png" alt="Peek app icon" width="320">
 </p>
 
 ## What it shows
