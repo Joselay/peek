@@ -1,8 +1,16 @@
-# Peek
+<p align="center">
+  <img src="Assets/peek-logo.svg" alt="Peek logo" width="96" height="96">
+</p>
+
+<h1 align="center">Peek</h1>
 
 Unofficial native macOS menu bar usage monitor for Codex, written in Swift.
 
 This project is not affiliated with OpenAI.
+
+<p align="center">
+  <img src="Assets/peek-preview.svg" alt="Peek menu bar app preview" width="720">
+</p>
 
 ## What it shows
 

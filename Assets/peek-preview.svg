@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" role="img" aria-labelledby="title desc">
+  <title id="title">Peek menu preview</title>
+  <desc id="desc">A macOS menu bar preview showing the Peek usage menu.</desc>
+  <defs>
+    <linearGradient id="wallpaper" x1="0" y1="0" x2="920" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.42" stop-color="#DFF7F2"/>
+      <stop offset="1" stop-color="#C7D2FE"/>
+    </linearGradient>
+    <filter id="menuShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="920" height="620" rx="28" fill="url(#wallpaper)"/>
+
+  <rect x="0" y="0" width="920" height="38" fill="#F8FAFC" opacity="0.88"/>
+  <text x="28" y="25" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" fill="#111827" font-weight="600">Peek</text>
+  <circle cx="719" cy="19" r="3.4" fill="#111827"/>
+  <rect x="733" y="16" width="3.8" height="7" rx="1.9" fill="#111827"/>
+  <rect x="742" y="12" width="3.8" height="11" rx="1.9" fill="#111827"/>
+  <rect x="751" y="8" width="3.8" height="15" rx="1.9" fill="#111827"/>
+  <rect x="760" y="14" width="3.8" height="9" rx="1.9" fill="#111827"/>
+  <text x="792" y="25" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" fill="#111827">Tue 10:42</text>
+
+  <rect x="541" y="50" width="314" height="316" rx="14" fill="#FFFFFF" opacity="0.94" filter="url(#menuShadow)"/>
+  <rect x="542" y="51" width="312" height="314" rx="13" fill="none" stroke="#E5E7EB"/>
+
+  <text x="568" y="91" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" fill="#111827" font-weight="700">5h limit</text>
+  <text x="780" y="91" font-family="'SF Mono', ui-monospace, monospace" font-size="15" fill="#111827" font-weight="700" text-anchor="end">72% left</text>
+  <rect x="568" y="112" width="260" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="568" y="112" width="187" height="8" rx="4" fill="#14B8A6"/>
+  <text x="568" y="145" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#6B7280">Resets 3:20 PM</text>
+
+  <text x="568" y="193" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" fill="#111827" font-weight="700">Weekly limit</text>
+  <text x="780" y="193" font-family="'SF Mono', ui-monospace, monospace" font-size="15" fill="#111827" font-weight="700" text-anchor="end">54% left</text>
+  <rect x="568" y="214" width="260" height="8" rx="4" fill="#E5E7EB"/>
+  <rect x="568" y="214" width="140" height="8" rx="4" fill="#2563EB"/>
+  <text x="568" y="247" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#6B7280">Resets May 21, 2026 9:00 AM</text>
+
+  <line x1="542" y1="267" x2="854" y2="267" stroke="#E5E7EB"/>
+  <text x="568" y="296" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" fill="#374151">Plan: pro</text>
+  <line x1="542" y1="316" x2="854" y2="316" stroke="#E5E7EB"/>
+
+  <text x="568" y="343" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" fill="#111827">Refresh Now</text>
+  <text x="818" y="343" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="13" fill="#6B7280" text-anchor="end">R</text>
+
+  <rect x="72" y="184" width="328" height="196" rx="24" fill="#FFFFFF" opacity="0.72"/>
+  <text x="106" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="40" fill="#111827" font-weight="800">Peek</text>
+  <text x="106" y="274" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="18" fill="#374151">Codex usage in your menu bar.</text>
+  <rect x="107" y="310" width="38" height="58" rx="19" fill="#14B8A6"/>
+  <rect x="161" y="278" width="38" height="90" rx="19" fill="#2563EB"/>
+  <rect x="215" y="242" width="38" height="126" rx="19" fill="#111827"/>
+  <rect x="269" y="294" width="38" height="74" rx="19" fill="#64748B"/>
+</svg>
